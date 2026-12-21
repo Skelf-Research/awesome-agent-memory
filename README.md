@@ -27,6 +27,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Letta](https://github.com/letta-ai/letta) - Platform for stateful agents, formerly MemGPT, in which agents edit their own memory blocks and search an archival memory.
 - [Mem0](https://github.com/mem0ai/mem0) - Memory layer that extracts facts from conversations, stores them and retrieves them for agents and applications, with a self-hosted option.
 - [MemMachine](https://github.com/MemMachine/MemMachine) - Memory layer for AI agents that stores long-term memory and exposes it through SDKs, a REST API and MCP.
+- [Memobase](https://github.com/memodb-io/memobase) - User profile and memory layer for AI chatbots that turns conversations into structured profiles and events, with Python and TypeScript SDKs and a self-hosted backend.
 - [memorg](https://github.com/neul-labs/memorg) - Python memory layer that stores, organises and retrieves conversation context using SQLite and a USearch vector index (maintained by the list authors' affiliates).
 - [Memori](https://github.com/MemoriLabs/Memori) - Model-agnostic memory layer that turns agent conversations and execution traces into queryable memory.
 - [MemOS](https://github.com/MemTensor/MemOS) - Memory operating system for language models and agents that manages persistent memory with hybrid retrieval.
